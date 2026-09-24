@@ -1,0 +1,107 @@
+[
+  {
+    "paper_id": "P079",
+    "errors": [],
+    "status": "HISTORICAL_RECEIPTS_MATCH_BASELINE",
+    "checked_module_count": 10,
+    "changed_since_historical_verification": {},
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "lake_manifest_sha256": "a8df0b606ec258561c226df89856884be433c19b49fb0a27335d69bb2b6e9fac",
+    "fresh_compilation": false,
+    "target_verification": "NOT_RUN",
+    "source_directory": "E:\\Lixiviant\\_Public\\_Repo\\papers\\P079-phosphorylation-stable-state-capacity",
+    "limitation": "Checks recorded hashes and successful old-toolchain receipts; does not independently replay proofs or verify claim interpretation.",
+    "preserved_files": {
+      "verify_receipt_2026-09-20.txt": "92ddc0f8a7f782b540063656ac111dbcc3aa8119c456678ce326ee0231f26758",
+      "lean_resolution.json": "371b3efc671ffa13d10f2bd3058b24643e68ef6939078b37f462b8189f2e5b34",
+      "historical-verification.json": "7ab48e5db04ec07d6f9e80fbe9b9ef3e443a0955675ba59e1785b584dd0b77c4",
+      "claims.json": "9440ab58b4fea1b74329089b744cd4298879f2dc7c5589c29a3b03152d0a8407"
+    }
+  },
+  {
+    "paper_id": "P080",
+    "errors": [],
+    "status": "HISTORICAL_RECEIPTS_MATCH_BASELINE",
+    "checked_module_count": 6,
+    "changed_since_historical_verification": {},
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "lake_manifest_sha256": "a8df0b606ec258561c226df89856884be433c19b49fb0a27335d69bb2b6e9fac",
+    "fresh_compilation": false,
+    "target_verification": "NOT_RUN",
+    "source_directory": "E:\\Lixiviant\\_Public\\_Repo\\papers\\P080-phosphorylation-sharp-steady-state-bound",
+    "limitation": "Checks recorded hashes and successful old-toolchain receipts; does not independently replay proofs or verify claim interpretation.",
+    "preserved_files": {
+      "lean_resolution.json": "371b3efc671ffa13d10f2bd3058b24643e68ef6939078b37f462b8189f2e5b34",
+      "lean_publication_algebra.json": "0315cf1bacda568f8e0fd2c9cbcf80be67c4e1f9b9f069078846578ab08a8f4f",
+      "historical-verification.json": "470d37af54a86c04bd104b139c35b78243b21db09ed04bf860db4fb73cf08150",
+      "claims.json": "71786ac05331d7dfc05d0831ee0943ef712070d5fcf3684ca4202c41ed31396f"
+    }
+  },
+  {
+    "paper_id": "P081",
+    "errors": [],
+    "status": "HISTORICAL_RECEIPTS_MATCH_BASELINE",
+    "checked_module_count": 638,
+    "changed_since_historical_verification": {},
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "lake_manifest_sha256": "a8df0b606ec258561c226df89856884be433c19b49fb0a27335d69bb2b6e9fac",
+    "fresh_compilation": false,
+    "target_verification": "NOT_RUN",
+    "source_directory": "E:\\Lixiviant\\_Public\\_Repo\\papers\\P081-unconstrained-pac-complexity",
+    "limitation": "Checks recorded hashes and successful old-toolchain receipts; does not independently replay proofs or verify claim interpretation.",
+    "preserved_files": {
+      "complexity_root.verify.json": "0153912c39ddaf3a6387a10883009d7377526cbad01874284f6f44628e0b5d84",
+      "historical-verification.json": "b1436a170fbbc6459341a0b4ce2f1bfd0e529ca0d56b052c4f6fba7a672493ab",
+      "claims.json": "73ee80f42c316cabefb51e45764b3f62092b9e95c570a703a2fe866d40505aa6"
+    }
+  },
+  {
+    "paper_id": "P082",
+    "errors": [],
+    "status": "HISTORICAL_RECEIPTS_MATCH_BASELINE",
+    "checked_module_count": 41,
+    "changed_since_historical_verification": {
+      "proofs/ACRZeroDivisors/OrderNormalForm.lean": {
+        "historical_sha256": "8993df4b6cd82a082a45d389f6e638e70a25be7a36bdd9d9d4111b3a8cd42cfd",
+        "current_sha256": "415eef56ebe7e29724938e12c1e36ed7124e21c97dfe0db6412d1333b4c031be"
+      },
+      "proofs/ACRZeroDivisors/OrderCertificate.lean": {
+        "historical_sha256": "c1646b6d6d750ae04154d882c5007d8364bc14b941d9e5d463000ff0865d3a7f",
+        "current_sha256": "9f8dfcbd6e852a51d7565771bec6bb652f3d7defb8d8052d0415c4e1eaa37e66"
+      },
+      "proofs/ACRZeroDivisors/OrderOutput.lean": {
+        "historical_sha256": "ff535d99991c0552a5c6bc58cd54c67aaccdfc534116870a72a9bbeb10c7eeea",
+        "current_sha256": "e98942c8b4418e44883f7417bc3ef68136703a970a005e2e8f170e05e0d8c246"
+      },
+      "proofs/ACRZeroDivisors/OrderReducedBasis.lean": {
+        "historical_sha256": "0b3668a8cd8281a890f5f9793eb143e05d03927abd7bcb7aad914cf4eb211c00",
+        "current_sha256": "507e3687128560e7904f89bd7594e0c19d302d12a6588aa5cdec4b51ad0dc19b"
+      },
+      "proofs/ACRZeroDivisors/OrderMain.lean": {
+        "historical_sha256": "72f0ebe04eca18e02ac0fa95a1934036d1fb15523df17a672b92085a2cf2962c",
+        "current_sha256": "567eea8fb27689f551bc31c410c2e6a39cf2d8ab352a7d61ed3a907c5afa9340"
+      },
+      "proofs/ACRZeroDivisors/BlockGrouping.lean": {
+        "historical_sha256": "55244e9a434249fd038d1efeb8234899dc4c15a88aea0adb56dbccf6119a9d8b",
+        "current_sha256": "054cf1b89117fbc09918326923a9b9453022a80346af3adef9341f1deae494e7"
+      },
+      "proofs/ACRZeroDivisors/ScalarExtension.lean": {
+        "historical_sha256": "fd4353b7d25300e5b3f0223f8289f59e251cef90ab2129cf5b4208c7549684d4",
+        "current_sha256": "7245fa0e56eedb3995954e09314933e4386425b099ba68c4cc616f36894f86ac"
+      }
+    },
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "lake_manifest_sha256": "a8df0b606ec258561c226df89856884be433c19b49fb0a27335d69bb2b6e9fac",
+    "fresh_compilation": false,
+    "target_verification": "NOT_RUN",
+    "source_directory": "E:\\Lixiviant\\_Public\\_Repo\\papers\\P082-zero-divisor-acr",
+    "limitation": "Checks recorded hashes and successful old-toolchain receipts; does not independently replay proofs or verify claim interpretation.",
+    "preserved_files": {
+      "campaign_root.verify.json": "0ed3be76fc6ee8706fe62aa0de90414251da8d1e813546dc1a8f72c7a72bda45",
+      "paper_root.verify.json": "5700abf5a18f6e1ac65fb5a289ffba3a938af703936d819bfa2e6ebb28faf700",
+      "regularity_certificates.verify.json": "13c1d1711b2076d56165c9d09778445bd7fa771771fadd0a751bcd5e6dbff36a",
+      "historical-verification.json": "e33a43ea89484b06d94d4262819f11bc8caae75f3fc30f13cdf17a5663697dbc",
+      "claims.json": "9cb8f49e4ac58c75aa2722ab2162012930764e003a124115ab12e78919a017cb"
+    }
+  }
+]

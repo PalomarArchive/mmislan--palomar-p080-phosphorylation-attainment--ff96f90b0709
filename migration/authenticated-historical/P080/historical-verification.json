@@ -1,0 +1,38 @@
+{
+  "paper_id": "P080",
+  "status": "SOURCE_AND_ENVIRONMENT_MATCHED",
+  "lean_toolchain": "leanprover/lean4:v4.30.0",
+  "lake_manifest_sha256": "a8df0b606ec258561c226df89856884be433c19b49fb0a27335d69bb2b6e9fac",
+  "fresh_destination_run": false,
+  "receipt_closures": [
+    {
+      "root_module": "proofs.PhosphorylationSharpness.Resolution",
+      "receipt": "papers/P080-phosphorylation-sharp-steady-state-bound/evidence/receipts/lean_resolution.json",
+      "receipt_sha256": "371b3efc671ffa13d10f2bd3058b24643e68ef6939078b37f462b8189f2e5b34",
+      "source_hashes": {
+        "proofs.PhosphorylationSharpness.Resolution": "9b9290642cabdfdf57a5ae5b6db7667f7a1fa48f0ccd769aab8d179c730e5904",
+        "proofs.PhosphorylationSharpness.Recurrence": "4c4554a2068f930cd04d85e3b839986bb0ef36e247479801abb20d10d67d70b4",
+        "proofs.PhosphorylationSharpness.Conversion": "6a3f2f552baccdb1fde2418b956e88acce0ca1b7abe22f7e6d55e6d69cb0b603",
+        "proofs.PhosphorylationSharpness.Source": "50b31d6d69dac67887c4da9018c52082ca87895f4ef0888ddf736ddd167ae821",
+        "proofs.PhosphorylationSharpness.Assembly": "c77e1596461700899ed91e37623a5a3832ce0eb156ff3428f7d4dec22b328505"
+      },
+      "probed_declarations": [
+        "PhosphorylationSharpness.sharp_lower_bound"
+      ]
+    },
+    {
+      "root_module": "proofs.PhosphorylationSharpness.PublicationAlgebra",
+      "receipt": "papers/P080-phosphorylation-sharp-steady-state-bound/evidence/receipts/lean_publication_algebra.json",
+      "receipt_sha256": "0315cf1bacda568f8e0fd2c9cbcf80be67c4e1f9b9f069078846578ab08a8f4f",
+      "source_hashes": {
+        "proofs.PhosphorylationSharpness.PublicationAlgebra": "de0233c5995d2d6140525885ff25f6305118fc280043c3a60520fb52ddcd78eb",
+        "proofs.PhosphorylationSharpness.Recurrence": "4c4554a2068f930cd04d85e3b839986bb0ef36e247479801abb20d10d67d70b4",
+        "proofs.PhosphorylationSharpness.Conversion": "6a3f2f552baccdb1fde2418b956e88acce0ca1b7abe22f7e6d55e6d69cb0b603"
+      },
+      "probed_declarations": [
+        "PhosphorylationSharpness.prescribedPair_identity"
+      ]
+    }
+  ],
+  "scope": "The 19-page manuscript includes a Lean theorem constructing 2n-1 distinct positive equilibria of the literal full mass-action system in one compatibility class for every positive n. Resolution and PublicationAlgebra have strict source/environment-matched receipts and saved elaborated standard-axiom interfaces. The construction uses the sufficiently-large-r coefficient estimate. The external upper bound, arbitrary prescribed ratios and rationality, interlacing and sharper positivity region, full slope/determinant formulas, openness and stability analysis are conventional. Finite Routh and substrate-window computations are not kernel proofs. The all-n stability conjecture printed here is historical: P079 establishes general stable-state capacity with different kinetics; the stronger standard-kinetics family is not thereby settled."
+}

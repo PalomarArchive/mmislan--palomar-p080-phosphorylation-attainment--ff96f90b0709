@@ -1,0 +1,81 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Attainment of 2n-1 positive steady states in sequential distributive phosphorylation",
+    "description": "For every integer n >= 1, the standard sequential distributive n-site phosphorylation mechanism admits positive reaction rates and 2n-1 distinct positive stationary states with common positive kinase, phosphatase and substrate totals. The construction establishes a uniform lower bound on the number of positive equilibria of the full mass-action system.",
+    "authors": [
+      "Michael Mislan"
+    ],
+    "responsible_maintainers": [
+      "Michael Mislan"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.DS"
+    ],
+    "msc2020": [
+      "34C23",
+      "92C45"
+    ]
+  },
+  "sources": [
+    {
+      "title": "The 2n-1 steady-state bound is sharp for sequential distributive phosphorylation",
+      "authors": [
+        "Michael Mislan"
+      ],
+      "type": "paper",
+      "relationship": "formalizes",
+      "note": "Companion manuscript: papers/P080/paper.pdf. The selected formal result is the constructive attainment theorem, PhosphorylationSharpness.sharp_lower_bound.",
+      "location": "papers/P080/paper.pdf"
+    },
+    {
+      "title": "On the number of steady states in a multiple futile cycle",
+      "authors": [
+        "Liming Wang",
+        "Eduardo D. Sontag"
+      ],
+      "type": "article",
+      "relationship": "background",
+      "id": "doi:10.1007/s00285-007-0145-z",
+      "location": "Theorem 3; Journal of Mathematical Biology 57 (2008), 29–52",
+      "note": "Published upper-bound context for the formal attainment result. https://www.sontaglab.org/FTPDIR/liming_wang_sontag_futile_cycles_JMB08.pdf"
+    },
+    {
+      "title": "A proof of unlimited multistability for phosphorylation cycles",
+      "authors": [
+        "Elisenda Feliu",
+        "Alan D. Rendall",
+        "Carsten Wiuf"
+      ],
+      "type": "article",
+      "relationship": "background",
+      "id": "doi:10.1088/1361-6544/ab9a1e",
+      "location": "Introduction; arXiv:1904.02983",
+      "note": "Context on numbers and stability of phosphorylation steady states."
+    }
+  ],
+  "status": {
+    "scope": "For every integer n >= 1, the standard sequential distributive n-site phosphorylation mechanism admits positive reaction rates and 2n-1 distinct positive stationary states with common positive kinase, phosphatase and substrate totals. The construction establishes a uniform lower bound on the number of positive equilibria of the full mass-action system."
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "tool_setup": "AI-assisted source migration, metadata preparation and statement packaging using Codex.",
+        "framework": "Codex",
+        "models": []
+      }
+    ],
+    "notes": "Historical tool/model provenance is not reconstructed or invented. The manuscript and preserved records contain available production disclosures. Current preparation does not constitute an independent human mathematical review."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "notes": "Source reading identifies a positive-rate mass-action attainment theorem with an injective family of stationary states at shared positive totals. The bounded preparation target Solution, Comparator and kernel checks passed in preparation/verification/P080-final-run/result.json. No Lean was executed for this editorial review."
+  },
+  "fidelity": {
+    "divergences": "The selected declaration proves attainment of 2n-1 distinct positive equilibria. The manuscript separately uses the published upper bound and gives a conventional nondegeneracy argument; those are not premises or conclusions of the selected Attains statement."
+  }
+}

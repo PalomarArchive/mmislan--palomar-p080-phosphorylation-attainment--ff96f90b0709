@@ -1,0 +1,30 @@
+{
+  "paper": "P080",
+  "problems": [
+    20
+  ],
+  "historical_verification": "BASELINE_RECEIPTS_AUTHENTICATED_NO_FRESH_REPLAY",
+  "challenge": "COMPILES_TARGET_STATEMENT_ONLY",
+  "solution": "VERIFIED_TARGET",
+  "target_compilation": "PASS",
+  "comparator": "PASS",
+  "independent_kernels": "PASS_CON_RON_NANODA",
+  "statement_fidelity": "PENDING",
+  "metadata_review": "SOURCE_REVIEWED_SCHEMA_VALID",
+  "scope_gap": false,
+  "publication": "NOT_AUTHORIZED",
+  "submission": "ON_HOLD",
+  "selected_declarations": [
+    "PhosphorylationSharpness.sharp_lower_bound"
+  ],
+  "verification_evidence": "preparation/verification/P080-final-run/result.json",
+  "lean_kernel": "PASS",
+  "historical_evidence": {
+    "audit": "preparation/historical-evidence-audit.json",
+    "preserved_directory": "migration/authenticated-historical/P080",
+    "checked_module_count": 6,
+    "changed_source_count": 0
+  },
+  "release_snapshot_verification": "PENDING_CLOUD",
+  "evidence_boundary": "Saved PASS covers final preparation proofs and configuration. Release removes unrelated SourceCompatibility stanza; exact release cloud check pending."
+}
