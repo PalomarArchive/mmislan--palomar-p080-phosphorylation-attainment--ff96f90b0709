@@ -37,7 +37,7 @@
         "Liming Wang",
         "Eduardo D. Sontag"
       ],
-      "type": "article",
+      "type": "paper",
       "relationship": "background",
       "id": "doi:10.1007/s00285-007-0145-z",
       "location": "Theorem 3; Journal of Mathematical Biology 57 (2008), 29–52",
@@ -50,7 +50,7 @@
         "Alan D. Rendall",
         "Carsten Wiuf"
       ],
-      "type": "article",
+      "type": "paper",
       "relationship": "background",
       "id": "doi:10.1088/1361-6544/ab9a1e",
       "location": "Introduction; arXiv:1904.02983",
